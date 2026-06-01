@@ -1,0 +1,31 @@
+--- Bill of Materials ---
+
+Ref.	Mfg.	Part No.	Description
+C1	--	--	capacitor, 100µF
+C2	--	--	capacitor, 470µF
+C3	--	--	capacitor, 100µF
+C4	--	--	capacitor, 220µF
+C5	--	--	capacitor, 220µF
+C6	--	--	capacitor, 58.76nF
+C7	--	--	capacitor, 9.04pF
+D1	OnSemi	1N4148	diode
+D2	OnSemi	1N4148	diode
+Q1	NXP	BC547B	bipolar transistor
+Q2	NXP	BC547B	bipolar transistor
+Q3	NXP	BC547B	bipolar transistor
+Qtip1	--	Qtip32a	bipolar transistor
+R1	--	--	resistor, 750
+R2	--	--	resistor, 750
+R3	--	--	resistor, 1.48K
+R6	--	--	resistor, 450K
+R7	--	--	resistor, 45.073K
+R8	--	--	resistor, 265.5
+R9	--	--	resistor, 11.45K
+R10	--	--	resistor, 1K
+R11	--	--	resistor, 1K
+R12	--	--	resistor, 10
+R13	--	--	resistor, 400K
+R14	--	--	resistor, 400K
+R15	--	--	resistor, 355
+TR1	--	Qtip31a	bipolar transistor
+UA1	(unknown)	UA741	(unknown 3rd party model)

@@ -1,0 +1,50 @@
+LTspice 26.0.1 for Windows
+Circuit: C:\users\abhinavv\Desktop\Degree\IIIT_HYD\Sem-4\EW-2\Project-1\2024102059_Project_1_Simulations\Full_circuit.net
+Start Time: Fri Jan 23 11:21:24 2026
+solver = Normal
+Maximum thread count: 16
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node n009 is floating.
+
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.257 seconds.
+
+Files loaded:
+C:\users\abhinavv\Desktop\Degree\IIIT_HYD\Sem-4\EW-2\Project-1\2024102059_Project_1_Simulations\Full_circuit.net
+C:\users\abhinavv\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\users\abhinavv\AppData\Local\LTspice\lib\cmp\standard.bjt
+C:\users\abhinavv\Desktop\Degree\IIIT_HYD\Sem-4\EW-2\Project-1\2024102059_Project_1_Simulations\tip31a.lib
+C:\users\abhinavv\Desktop\Degree\IIIT_HYD\Sem-4\EW-2\Project-1\2024102059_Project_1_Simulations\tip32a.lib
+C:\users\abhinavv\Desktop\Degree\IIIT_HYD\Sem-4\EW-2\Project-1\2024102059_Project_1_Simulations\UA741.301
+
+Fourier components of V(Vout)
+N-Period=10
+DC component:-0.285661
+
+Harmonic	Frequency	 Fourier 	Normalized	 Phase  	Normalized
+ Number 	  [Hz]   	Component	 Component	[degree]	Phase [deg]
+    1   	 2.000e+04	 1.072e-01	 1.000e+00	   30.02°	    0.00°
+    2   	 4.000e+04	 2.566e-02	 2.395e-01	   46.07°	   16.05°
+    3   	 6.000e+04	 1.241e-02	 1.158e-01	   56.68°	   26.66°
+    4   	 8.000e+04	 7.480e-03	 6.981e-02	   67.66°	   37.64°
+    5   	 1.000e+05	 1.133e-02	 1.057e-01	   58.46°	   28.44°
+    6   	 1.200e+05	 6.147e-03	 5.737e-02	   81.54°	   51.52°
+    7   	 1.400e+05	 5.547e-03	 5.177e-02	   77.19°	   47.18°
+    8   	 1.600e+05	 4.925e-03	 4.596e-02	   83.04°	   53.02°
+    9   	 1.800e+05	 4.671e-03	 4.360e-02	   71.45°	   41.43°
+   10   	 2.000e+05	 3.385e-03	 3.159e-02	   80.14°	   50.12°
+   11   	 2.200e+05	 3.950e-03	 3.686e-02	   82.00°	   51.98°
+   12   	 2.400e+05	 3.136e-03	 2.927e-02	   82.79°	   52.77°
+   13   	 2.600e+05	 2.935e-03	 2.739e-02	   81.54°	   51.53°
+   14   	 2.800e+05	 2.789e-03	 2.603e-02	   79.96°	   49.95°
+   15   	 3.000e+05	 2.648e-03	 2.472e-02	   87.29°	   57.28°
+   16   	 3.200e+05	 2.443e-03	 2.280e-02	   81.86°	   51.84°
+   17   	 3.400e+05	 2.186e-03	 2.040e-02	   83.12°	   53.10°
+   18   	 3.600e+05	 2.139e-03	 1.996e-02	   81.42°	   51.41°
+   19   	 3.800e+05	 2.000e-03	 1.866e-02	   83.26°	   53.24°
+   20   	 4.000e+05	 2.033e-03	 1.898e-02	   87.97°	   57.95°
+Partial Harmonic Distortion: 32.261481%
+Total Harmonic Distortion:   3939.236279%
+
