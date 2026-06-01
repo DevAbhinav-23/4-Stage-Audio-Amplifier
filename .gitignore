@@ -1,0 +1,10 @@
+# Build / editor artifacts
+*.bak
+*.tmp
+*.asv
+*.mex*
+~*
+
+# OS
+.DS_Store
+Thumbs.db
