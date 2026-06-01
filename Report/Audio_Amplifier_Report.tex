@@ -1,0 +1,279 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{url}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+\begin{document}
+
+\title{Audio Amplifier Design \& Verification}
+
+\author{
+    \IEEEauthorblockN{Diddigi Srivatsa}
+    \IEEEauthorblockA{2025122009\\
+    diddigi.srivatsa@research.iiit.ac.in\\
+    IIIT Hyderabad, ECE Department}
+    \and
+    \IEEEauthorblockN{Abhinav Venkata K}
+    \IEEEauthorblockA{2024102059\\
+    abhinav.kota@students.iiit.ac.in\\
+    IIIT Hyderabad, ECE Department}
+}
+
+\maketitle
+
+\begin{abstract}
+This project presents the design and implementation of an audio amplifier capable of amplifying weak audio signals (10-20 mV p-p) to drive a 10 $\Omega$ load with $\geq$ 1.5 W output power. The amplifier chain consists of four stages: a differential pre-amplifier for noise rejection, a common-emitter gain stage for voltage amplification, an active band-pass filter (20 Hz - 20 kHz), and a Class AB power amplifier. The design achieves a total voltage gain $\geq$ 500 through cascading the pre-amplifier and gain stages. Theoretical analysis, LTspice simulations, and hardware measurements are compared to validate the design.
+\end{abstract}
+
+\IEEEkeywords{Audio Amplifier, Pre-amplifier, Power Amplifier, LM386, TL072, LTspice, PCB Design, Audio Frequency}
+
+\section{Introduction}
+
+\subsection{Background}
+Audio amplifiers are essential in audio systems to boost weak electrical signals (typically 10-20 mV) from sources like microphones to levels capable of driving speakers. Key performance metrics include voltage gain, efficiency, frequency response (20 Hz - 20 kHz), signal-to-noise ratio (SNR), and Common-Mode Rejection Ratio (CMRR) [1][2][3].
+
+A typical audio amplifier consists of four cascaded stages: (1) Pre-amplifier using differential configuration for initial amplification and noise rejection with high input impedance; (2) Common-emitter amplifier for voltage gain; (3) Active band-pass filter to limit frequency range to audible spectrum; (4) Class AB power amplifier for delivering required power to low-impedance loads [4].
+
+\subsection{Project Specifications}
+\begin{itemize}
+    \item \textbf{Supply Voltage:} $\pm$5 V
+    \item \textbf{Input Signal:} 10-20 mV peak-to-peak
+    \item \textbf{Total Gain:} $G_1 \times G_2 \geq$ 500
+    \item \textbf{Frequency Response:} 20 Hz to 20 kHz
+    \item \textbf{Output Power:} $\geq$ 1.5 W into 10 $\Omega$ load
+    \item \textbf{Power Amplifier:} No voltage gain (current amplification only)
+\end{itemize}
+
+\subsection{Objective}
+The objectives of this project are to:
+\begin{itemize}
+    \item Design a differential pre-amplifier with high CMRR for noise rejection
+    \item Implement a common-emitter gain stage for required voltage amplification
+    \item Design an active band-pass filter with 20 Hz and 20 kHz cutoff frequencies
+    \item Develop a Class AB power amplifier delivering 1.5 W to 10 $\Omega$ load
+    \item Verify the design through LTspice simulation and hardware implementation
+    \item Compare theoretical, simulated, and measured results
+\end{itemize}
+
+\section{Literature Survey}
+
+\subsection{Amplifier Classification}
+% Class A, Class B, Class AB, Class C amplifiers
+% Comparison of efficiency and applications
+
+\subsection{Operational Amplifier Basics}
+% Ideal op-amp characteristics
+% Feedback configurations
+
+\subsection{TL072}
+% Dual JFET input operational amplifier
+% Features and applications in audio circuits
+
+\subsection{LM386}
+% Low voltage audio power amplifier
+% Features and usage in power amplification stage
+
+\section{Theoretical Background}
+
+\subsection{Differential Amplifier}
+% Working principle of differential amplifier
+% Single-ended vs differential output
+% Importance in pre-amplification stage
+
+\subsection{Common-Emitter Amplifier}
+% Circuit configuration and working
+% Phase inversion property
+% Voltage and current gain characteristics
+
+\subsection{Stability Factor}
+% Definition and importance
+% Thermal stability considerations
+% Formula: S = dIC/dICBO
+% Effect of temperature variations on collector current
+
+\subsection{Common-Mode Rejection Ratio (CMMR)}
+% Definition: CMRR = 20 log(Ad/Ac)
+% Importance in noise rejection
+% Differential mode gain vs common mode gain
+
+\subsection{Band-Pass Filter Theory}
+% Active band-pass filter configuration
+% High-pass and low-pass sections
+% Cutoff frequency calculations
+% Transfer function derivation
+
+\section{Circuit Design}
+
+\subsection{Power Supply Design}
+
+\subsection{Voltage Regulator}
+% Purpose of voltage regulator
+% IC-7805 for positive voltage regulation
+% IC-7905 for negative voltage regulation
+% Capacitor values selection
+
+\subsection{Pre-amplifier Stage}
+
+\subsection{Purpose and Working}
+% Initial amplification
+% Noise reduction (SNR improvement)
+% High input impedance requirement
+% Differential amplifier configuration
+
+\subsection{DC Analysis}
+% Bias current calculations
+% Transconductance calculation: gm = IC/VT
+% Collector current determination
+
+\subsection{AC Analysis}
+% Small signal model
+% Gain expression derivation
+% Input and output impedance calculations
+
+\subsection{Component Selection}
+% RC values calculation
+% RE values calculation
+% Design for desired gain
+
+\subsection{Gain Stage (Common-Emitter Amplifier)}
+
+\subsection{Working Principle}
+% High input impedance
+% Voltage and current gain
+% Phase inversion (180° shift)
+
+\subsection{DC Analysis}
+% Base voltage calculation using voltage divider
+% Emitter current calculation
+% Collector current determination
+
+\subsection{AC Analysis}
+% Small signal model analysis
+% Gain equation: Gain = -RC/(1/gm + RE)
+% Input impedance calculation
+
+\subsection{Stability Analysis}
+% Stability factor S calculation
+% Thermal runaway prevention
+% Biasing resistor selection criteria
+
+\subsection{Component Selection}
+% RB1 and RB2 values
+% RC value for desired gain
+% RE1 and RE2 values
+% Coupling and bypass capacitors
+
+\subsection{Active Band-Pass Filter}
+
+\subsection{Frequency Response Analysis}
+% High-pass section cutoff: fL = 1/(2πR1C1)
+% Low-pass section cutoff: fH = 1/(2πR2C2)
+% Midband gain analysis
+
+\subsection{Phase Response Analysis}
+% Phase shift at different frequencies
+% Inverting behavior in midband
+
+\subsection{Component Selection}
+% Calculation of C1 for 20 Hz cutoff
+% Calculation of C2 for 20 kHz cutoff
+% R1 = R2 for unity gain in midband
+
+\subsection{Power Amplifier}
+
+\subsection{Class AB Configuration}
+% Push-pull configuration
+% Purpose of diodes in biasing
+% Power transistor selection
+% Heat sink requirements
+
+\section{Simulation}
+
+\subsection{Software Used}
+% LTspice simulation environment
+
+\subsection{Pre-amplifier Simulation}
+% Circuit schematic
+% Input/output waveforms
+% Gain measurement
+% CMRR calculation
+
+\subsection{Gain Stage Simulation}
+% Circuit schematic
+% Input/output waveforms
+% Gain measurement
+% Comparison with theoretical values
+
+\subsection{Filter Simulation}
+% Frequency response plot
+% Cutoff frequency verification
+% Bandwidth analysis
+
+\subsection{Power Amplifier Simulation}
+% Circuit configuration
+% Output power measurement
+% Distortion analysis
+
+\section{Hardware Implementation}
+
+\subsection{Components Used}
+% List of all components with values
+% Transistors used: BC547B
+% ICs: TL072, LM386
+% Capacitors and resistors
+
+\subsection{PCB Design}
+% Circuit layout considerations
+% Ground plane
+% Component placement
+
+\subsection{Testing}
+% Test equipment: DSO, Function generator
+% Measurement procedures
+% Safety considerations
+
+\vspace{5mm}
+\noindent \textbf{Supplementary Material:} Hardware testing videos available at: \url{https://iiithydstudents-my.sharepoint.com/:f:/g/personal/abhinav_kota_students_iiit_ac_in/IgCVoZCcJAcgSK6399BTihOhAc2Gc35h52Gx_VnZvn4Myug?e=LopW4V}
+
+\section{Results and Discussion}
+
+\subsection{Theoretical vs Simulation Comparison}
+% Pre-amplifier gain comparison
+% Gain stage gain comparison
+% Filter cutoff verification
+
+\subsection{Hardware Results}
+% Pre-amplifier output measurements
+% Gain stage output measurements
+% Overall system performance
+
+\subsection{Analysis}
+% Sources of error
+% Deviations from theoretical values
+% Performance metrics
+
+\section{Conclusion}
+% Summary of the project
+% Achievement of specifications
+% Lessons learned
+
+\section{Future Scope}
+% Improvements in design
+% Advanced filtering techniques
+% Adaptive gain control
+
+\section{References}
+% [1] Reference 1 details
+% [2] Reference 2 details
+% [3] Reference 3 details
+% [4] Reference 4 details (reference-main.pdf)
+% Add all references from the provided papers
+
+\end{document}
